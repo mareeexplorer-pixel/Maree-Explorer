@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MareeExplorations — Discover South Africa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home"><span class="logo-mark">ME</span> MareeExplorations</a>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#packs">Packs</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>MareeExplorations — Discover South Africa</h1>
+        <p class="lead">Curated journeys — from renowned wine farms to adrenaline-fueled adventures. Travel with local insight, elegant comfort, and unforgettable photography moments.</p>
+        <a class="btn primary" href="#packs">Explore Packs</a>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="about-grid">
+          <div>
+            <h2>About Us</h2>
+            <p>At MareeExplorations, we bring travelers from around the world to experience South Africa’s rich landscapes, cultures, and flavours. Our curated trips blend luxury, authenticity and sustainable local partnerships.</p>
+            <ul class="features">
+              <li>Local guides & verified partners</li>
+              <li>Small-group & private options</li>
+              <li>Responsible & sustainable travel</li>
+            </ul>
+            <a class="btn" href="#contact">Get in Touch</a>
+          </div>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b?q=80&w=1400&auto=format&fit=crop" alt="South Africa landscape">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="packs" class="section packs">
+      <div class="container">
+        <h2>Packs</h2>
+        <p class="section-sub">Choose a curated experience — each pack includes local guides, transport options, and photo stops.</p>
+        <div class="packs-grid">
+          <article class="pack-card">
+            <img src="https://images.unsplash.com/photo-1506801310323-534be5e7f6f2?q=80&w=1200&auto=format&fit=crop" alt="Wine farms">
+            <div class="card-body">
+              <h3>Wine Farms</h3>
+              <p>Explore the Cape Winelands: tastings at boutique estates, cellar tours, gourmet picnics and elegant stays.</p>
+              <ul>
+                <li>Private tastings</li>
+                <li>Gourmet pairings</li>
+                <li>Boutique accommodation</li>
+              </ul>
+              <button class="btn secondary" data-pack="Wine Farms">Enquire</button>
+            </div>
+          </article>
+
+          <article class="pack-card">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop" alt="Adventure">
+            <div class="card-body">
+              <h3>Adventure</h3>
+              <p>From safaris to shark-cage diving, and mountain hikes to scenic drives — adventure for every thrill level.</p>
+              <ul>
+                <li>Guided safaris</li>
+                <li>Coastal & mountain activities</li>
+                <li>Photography-focused itineraries</li>
+              </ul>
+              <button class="btn secondary" data-pack="Adventure">Enquire</button>
+            </div>
+          </article>
+
+          <article class="pack-card">
+            <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c0?q=80&w=1200&auto=format&fit=crop" alt="Cultural experiences">
+            <div class="card-body">
+              <h3>Cultural Experiences</h3>
+              <p>Immersive cultural visits, local artisans, township tours, and culinary experiences celebrating South Africa’s diversity.</p>
+              <ul>
+                <li>Community visits</li>
+                <li>Local food & markets</li>
+                <li>Handmade crafts & workshops</li>
+              </ul>
+              <button class="btn secondary" data-pack="Cultural Experiences">Enquire</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <h2>Photo Gallery</h2>
+        <p class="section-sub">A selection of moments from across the country.</p>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop" alt="Gallery">
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="section-sub">Ready to plan your trip? Send us a message and we'll respond within 48 hours.</p>
+        <form id="contactForm" class="contact-form">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Email address" required>
+          <textarea name="message" rows="5" placeholder="Tell us about your travel dates or questions"></textarea>
+          <button type="submit" class="btn primary">Send Inquiry</button>
+        </form>
+        <p class="form-note">Or email us directly: <a href="mailto:hello@mareeexplorations.example">hello@mareeexplorations.example</a></p>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> MareeExplorations — Discover South Africa</p>
+      </div>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
